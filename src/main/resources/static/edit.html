@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>글 수정 - moyeo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+  <main>
+    <section class="panel">
+      <h1>글 수정</h1>
+      <form id="post-form" novalidate>
+        <div class="field">
+          <label for="title">제목</label>
+          <input id="title" name="title" maxlength="100">
+          <p class="error" id="title-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="content">본문</label>
+          <textarea class="tall" id="content" name="content"></textarea>
+          <p class="error" id="content-error" hidden></p>
+        </div>
+        <p class="error" id="form-error" role="alert" hidden></p>
+        <div class="actions">
+          <button class="button primary" type="submit">수정하기</button>
+          <a class="button" id="cancel" href="index.html">취소</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/mock.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/edit.js"></script>
+</body>
+</html>

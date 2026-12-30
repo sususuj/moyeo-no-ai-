@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>회원가입 - moyeo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+  <main class="narrow">
+    <section class="panel" id="signup-panel">
+      <h1>회원가입</h1>
+      <form id="signup-form" novalidate>
+        <div class="field">
+          <label for="email">이메일</label>
+          <input id="email" name="email" type="email" maxlength="100" autocomplete="email">
+          <p class="error" id="email-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="password">비밀번호</label>
+          <input id="password" name="password" type="password" autocomplete="new-password">
+          <p class="error" id="password-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="nickname">닉네임</label>
+          <input id="nickname" name="nickname" maxlength="30" autocomplete="nickname">
+          <p class="error" id="nickname-error" hidden></p>
+        </div>
+        <p class="error" id="form-error" role="alert" hidden></p>
+        <div class="actions"><button class="button primary" type="submit">가입하기</button></div>
+      </form>
+      <p class="form-foot">이미 회원이라면 <a href="login.html">로그인</a></p>
+    </section>
+
+    <section class="panel done" id="signup-done" hidden>
+      <div data-pixel="hatched"></div>
+      <h1>가입했어요!</h1>
+      <p>로그인하고 모험을 시작해 보세요.</p>
+      <a class="button primary" href="login.html">로그인하기</a>
+    </section>
+  </main>
+
+  <script src="js/mock.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>
